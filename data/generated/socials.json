@@ -1,0 +1,26 @@
+[
+  {
+    "platform": "email",
+    "label": "ckchamindukavya@gmail.com",
+    "url": "mailto:ckchamindukavya@gmail.com",
+    "display_order": 1
+  },
+  {
+    "platform": "github",
+    "label": "GitHub",
+    "url": "https://github.com/chamindu",
+    "display_order": 2
+  },
+  {
+    "platform": "linkedin",
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/chamindu",
+    "display_order": 3
+  },
+  {
+    "platform": "x",
+    "label": "X / Twitter",
+    "url": "https://x.com",
+    "display_order": 4
+  }
+]

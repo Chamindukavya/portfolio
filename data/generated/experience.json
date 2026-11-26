@@ -1,0 +1,46 @@
+[
+  {
+    "id": "exp-sample-1",
+    "company": "Sample Digital Product Lab",
+    "position": "Full-Stack Software Engineering Intern (Sample)",
+    "employment_type": "Internship",
+    "start_date": "2025-05",
+    "end_date": "2025-11",
+    "description": "Sample entry demonstrating timeline layout. Collaborated on internal web dashboards, API endpoints, and automated testing workflows.",
+    "responsibilities": [
+      "Built responsive React modules with strict TypeScript contracts",
+      "Implemented REST endpoints and data validation schemas",
+      "Automated Excel-to-JSON reporting exports"
+    ],
+    "technologies": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "is_sample": true
+  },
+  {
+    "id": "exp-sample-2",
+    "company": "Independent Freelance & Open Source",
+    "position": "Software Builder (Sample)",
+    "employment_type": "Part-Time / Projects",
+    "start_date": "2024-01",
+    "end_date": "Present",
+    "description": "Sample entry demonstrating project-based engineering work focused on web tools and interactive interfaces.",
+    "responsibilities": [
+      "Designed monochrome UI systems and accessible React component libraries",
+      "Built 2D browser interactions using Phaser 3 and HTML5 Canvas",
+      "Maintained clean documentation and CI deployment scripts"
+    ],
+    "technologies": [
+      "Next.js",
+      "Phaser 3",
+      "Tailwind CSS",
+      "Python",
+      "Vercel"
+    ],
+    "is_sample": true
+  }
+]

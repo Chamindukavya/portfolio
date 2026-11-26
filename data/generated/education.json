@@ -1,0 +1,16 @@
+[
+  {
+    "id": "edu-sample-1",
+    "institution": "University of Computing & Technology (Sample)",
+    "degree": "B.Sc. (Hons) Undergraduate Degree (Sample)",
+    "field": "Software Engineering & Computer Science",
+    "start_date": "2022",
+    "end_date": "2026",
+    "description": "Sample academic entry illustrating the Academy timeline. Coursework spanning algorithms, software architecture, database systems, and machine learning.",
+    "achievements": [
+      "Capstone focus on interactive web software and clinical data tooling",
+      "Active participant in university builder hackathons (Sample)"
+    ],
+    "is_sample": true
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "CHAMINDU.EXE",
+  "description": "A monochrome top-down 2D cartoon adventure game portfolio where visitors explore Developer Island to discover Chamindu's skills, projects, experience, and contact links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

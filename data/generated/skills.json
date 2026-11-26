@@ -1,0 +1,178 @@
+[
+  {
+    "id": "sk-ts",
+    "name": "TypeScript",
+    "category": "Programming Languages",
+    "proficiency": 92,
+    "icon": "code",
+    "display_order": 1
+  },
+  {
+    "id": "sk-js",
+    "name": "JavaScript (ES2024)",
+    "category": "Programming Languages",
+    "proficiency": 92,
+    "icon": "code",
+    "display_order": 2
+  },
+  {
+    "id": "sk-py",
+    "name": "Python",
+    "category": "Programming Languages",
+    "proficiency": 86,
+    "icon": "terminal",
+    "display_order": 3
+  },
+  {
+    "id": "sk-java",
+    "name": "Java",
+    "category": "Programming Languages",
+    "proficiency": 78,
+    "icon": "cpu",
+    "display_order": 4
+  },
+  {
+    "id": "sk-react",
+    "name": "React & Next.js",
+    "category": "Frontend Development",
+    "proficiency": 92,
+    "icon": "layout",
+    "display_order": 5
+  },
+  {
+    "id": "sk-tw",
+    "name": "Tailwind CSS",
+    "category": "Frontend Development",
+    "proficiency": 90,
+    "icon": "palette",
+    "display_order": 6
+  },
+  {
+    "id": "sk-phaser",
+    "name": "Phaser 3 (2D WebGL/Canvas)",
+    "category": "Frontend Development",
+    "proficiency": 84,
+    "icon": "gamepad",
+    "display_order": 7
+  },
+  {
+    "id": "sk-motion",
+    "name": "Framer Motion",
+    "category": "Frontend Development",
+    "proficiency": 85,
+    "icon": "sparkles",
+    "display_order": 8
+  },
+  {
+    "id": "sk-node",
+    "name": "Node.js & Express",
+    "category": "Backend Development",
+    "proficiency": 88,
+    "icon": "server",
+    "display_order": 9
+  },
+  {
+    "id": "sk-fastapi",
+    "name": "FastAPI",
+    "category": "Backend Development",
+    "proficiency": 82,
+    "icon": "zap",
+    "display_order": 10
+  },
+  {
+    "id": "sk-rest",
+    "name": "REST & WebSocket APIs",
+    "category": "Backend Development",
+    "proficiency": 86,
+    "icon": "network",
+    "display_order": 11
+  },
+  {
+    "id": "sk-pg",
+    "name": "PostgreSQL",
+    "category": "Databases",
+    "proficiency": 84,
+    "icon": "database",
+    "display_order": 12
+  },
+  {
+    "id": "sk-mongo",
+    "name": "MongoDB",
+    "category": "Databases",
+    "proficiency": 78,
+    "icon": "database",
+    "display_order": 13
+  },
+  {
+    "id": "sk-redis",
+    "name": "Redis",
+    "category": "Databases",
+    "proficiency": 74,
+    "icon": "layers",
+    "display_order": 14
+  },
+  {
+    "id": "sk-docker",
+    "name": "Docker",
+    "category": "Cloud and DevOps",
+    "proficiency": 80,
+    "icon": "box",
+    "display_order": 15
+  },
+  {
+    "id": "sk-vercel",
+    "name": "Vercel & CI/CD",
+    "category": "Cloud and DevOps",
+    "proficiency": 86,
+    "icon": "cloud",
+    "display_order": 16
+  },
+  {
+    "id": "sk-linux",
+    "name": "Linux & Nginx",
+    "category": "Cloud and DevOps",
+    "proficiency": 78,
+    "icon": "terminal",
+    "display_order": 17
+  },
+  {
+    "id": "sk-ml",
+    "name": "Scikit-Learn & Pandas",
+    "category": "AI and Machine Learning",
+    "proficiency": 80,
+    "icon": "brain",
+    "display_order": 18
+  },
+  {
+    "id": "sk-genai",
+    "name": "Applied LLM Integrations",
+    "category": "AI and Machine Learning",
+    "proficiency": 84,
+    "icon": "bot",
+    "display_order": 19
+  },
+  {
+    "id": "sk-git",
+    "name": "Git & GitHub",
+    "category": "Tools and Technologies",
+    "proficiency": 92,
+    "icon": "git-branch",
+    "display_order": 20
+  },
+  {
+    "id": "sk-exceljs",
+    "name": "ExcelJS Data Pipelines",
+    "category": "Tools and Technologies",
+    "proficiency": 88,
+    "icon": "table",
+    "display_order": 21
+  },
+  {
+    "id": "sk-figma",
+    "name": "Figma & Systems Design",
+    "category": "Tools and Technologies",
+    "proficiency": 82,
+    "icon": "pen-tool",
+    "display_order": 22
+  }
+]

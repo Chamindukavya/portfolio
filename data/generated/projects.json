@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ckdu-diagnostic-portal",
+    "title": "CKDU Clinical Screening Portal (Sample)",
+    "category": "AI & HealthTech",
+    "short_description": "Sample Project: Machine learning risk-screening dashboard for clinical biomarker waveforms and patient triage.",
+    "description": "Sample demonstration project illustrating a clinical decision-support interface. Built to visualize longitudinal patient markers, surface model risk explanations clearly for clinicians, and export structured diagnostic summaries.",
+    "technologies": [
+      "TypeScript",
+      "React",
+      "Python",
+      "FastAPI",
+      "Scikit-learn",
+      "Tailwind CSS"
+    ],
+    "thumbnail": "/images/projects/ckdu-cover.jpg",
+    "gallery": [
+      "/images/projects/ckdu-cover.jpg",
+      "/images/projects/devflow-cover.jpg"
+    ],
+    "github_url": "https://github.com/chamindu",
+    "demo_url": "https://github.com/chamindu",
+    "featured": true,
+    "status": "Sample Case Study",
+    "display_order": 1,
+    "is_sample": true
+  },
+  {
+    "id": "developer-island-engine",
+    "title": "CHAMINDU.EXE World Engine",
+    "category": "2D Game & Web",
+    "short_description": "Top-down monochrome 2D adventure portfolio engine combining Phaser 3 physics with an Excel-driven React UI.",
+    "description": "An interactive browser world built around a clean event bus connecting Phaser 3 arcade physics, procedural monochrome ink textures, distance-based proximity prompts, minimap fast-travel, and an ExcelJS content pipeline.",
+    "technologies": [
+      "TypeScript",
+      "Phaser 3",
+      "React",
+      "Tailwind CSS",
+      "ExcelJS",
+      "Motion"
+    ],
+    "thumbnail": "/images/projects/island-engine-cover.jpg",
+    "gallery": [
+      "/images/projects/island-engine-cover.jpg",
+      "/images/projects/island-map-sketch.jpg"
+    ],
+    "github_url": "https://github.com/chamindu",
+    "demo_url": "/",
+    "featured": true,
+    "status": "Live Interactive",
+    "display_order": 2,
+    "is_sample": false
+  },
+  {
+    "id": "devflow-pipeline-cli",
+    "title": "DevFlow Build Visualizer (Sample)",
+    "category": "Developer Tools",
+    "short_description": "Sample Project: Monochrome node graph and CLI runner for inspecting local CI/CD build stages.",
+    "description": "Sample demonstration project showcasing a deterministic build-graph visualizer. Parses pipeline manifests into crisp step-by-step diagrams with zero external clutter so engineers can inspect container build stages offline.",
+    "technologies": [
+      "Node.js",
+      "TypeScript",
+      "Docker",
+      "GitHub Actions",
+      "Ink CLI"
+    ],
+    "thumbnail": "/images/projects/devflow-cover.jpg",
+    "gallery": [
+      "/images/projects/devflow-cover.jpg",
+      "/images/projects/ckdu-cover.jpg"
+    ],
+    "github_url": "https://github.com/chamindu",
+    "demo_url": "",
+    "featured": false,
+    "status": "Sample Prototype",
+    "display_order": 3,
+    "is_sample": true
+  }
+]
