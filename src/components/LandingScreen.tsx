@@ -80,7 +80,7 @@ export function LandingScreen({
                   ? "Close navigation menu"
                   : "Open navigation menu"
               }
-              className="md:hidden ink-btn inline-flex items-center justify-center bg-white text-black p-2.5 hover:bg-black hover:text-white cursor-pointer"
+              className="md:hidden ink-btn inline-flex items-center justify-center bg-white text-black p-0 hover:bg-black hover:text-white cursor-pointer"
             >
               {mobileMenuOpen ? (
                 <X className="w-5 h-5" aria-hidden="true" />
