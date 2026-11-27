@@ -296,7 +296,7 @@ export function QuickPortfolioView({
 
       <main className="mx-auto max-w-6xl px-4 sm:px-6 py-8 sm:py-12 space-y-14">
         {/* Back Breadcrumb & Mobile Section Jump Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-4 border-b-2 border-black pb-4 bg-white p-4">
+        {/* <div className="flex flex-wrap items-center justify-between gap-4 border-b-2 border-black pb-4 bg-white p-4">
           <button
             type="button"
             onClick={onBackToHome}
@@ -308,7 +308,7 @@ export function QuickPortfolioView({
           <p className="font-mono-tabular text-xs text-black/75">
             Direct Portfolio Mode · Excel-Driven Content
           </p>
-        </div>
+        </div> */}
 
         {/* 01. ABOUT ME */}
         <section id="section-about" aria-labelledby="qp-about-title" className="scroll-mt-24 space-y-6">
@@ -337,12 +337,7 @@ export function QuickPortfolioView({
                     <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
                     {profile.location}
                   </span>
-                  {profile.is_sample && (
-                    <>
-                      <span aria-hidden="true">·</span>
-                      <span>Sample Portfolio Profile</span>
-                    </>
-                  )}
+                    
                 </div>
 
                 <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-black">
@@ -354,7 +349,7 @@ export function QuickPortfolioView({
                 <p className="text-sm italic border-y border-black/20 py-2.5 text-black">
                   &ldquo;{profile.introduction}&rdquo;
                 </p>
-                <p className="text-sm sm:text-base leading-relaxed text-black/85">
+                <p className="text-lg sm:text-xl leading-relaxed text-black/85">
                   {profile.biography}
                 </p>
               </div>

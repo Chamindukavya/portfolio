@@ -53,12 +53,7 @@ export function AboutModal({
                     <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
                     {profile.location}
                   </span>
-                  {profile.is_sample && (
-                    <>
-                      <span aria-hidden="true">·</span>
-                      <span>Sample Portfolio Profile</span>
-                    </>
-                  )}
+                  
                 </div>
                 <h3 className="font-display text-2xl sm:text-3xl font-extrabold text-black mt-1">
                   {profile.name}

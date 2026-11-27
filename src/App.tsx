@@ -180,6 +180,10 @@ export default function App() {
             profile={portfolioData.profile}
             onStartExploring={handleStartExploring}
             onQuickPortfolio={handleQuickPortfolio}
+            onContactMe={() => {
+              soundManager.playOpenModal();
+              openLocationModal('contact');
+            }}
           />
         ) : screenMode === 'portfolio' ? (
           <QuickPortfolioView
